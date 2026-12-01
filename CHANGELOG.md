@@ -4,6 +4,8 @@ All notable changes to Foundry MCP Live are documented in this file.
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-01
+
 ### Added
 
 - **Editor autosave guard.** A journal page open in Foundry's editor with
